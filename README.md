@@ -1,46 +1,151 @@
-Naraak Privacy Policy Last Updated: August23, 2026 Naraak – Appointments Made Easy ("Naraak", "we", "our", or "us") is an appointment booking platform that helps users find and book appointments with doctors, clinics, medical centers, and laboratories.
+# Enayetak Privacy Policy
 
-This Privacy Policy explains how we collect, use, and protect information when you use the Naraak application and related services.
+**Last updated: December 29, 2026**
 
-Naraak is an appointment booking platform only. We do not provide medical advice, diagnosis, treatment, or emergency medical services through the application.
+Enayetak ("Enayetak", "we", "our", or "us") is a home healthcare services app operated by Cyparta. Through the app you can request home doctor and nursing visits, home medical tests, medical supplies and equipment (for purchase or rental), and products from our medical marketplace, and you can keep a medical file of your requests and attachments.
 
-Information We Collect We aim to keep the information we collect limited to what is necessary to provide and manage our appointment booking service. Account Information When you create an account or sign in to Naraak, we may process the information required to create, maintain, and authenticate your account. The specific information collected depends on the registration and authentication method available in the application.
-Appointment Information When you book an appointment through Naraak, we may collect and store information necessary to process and manage your booking, such as: The selected doctor, clinic, medical center, or laboratory The selected specialty or service The selected appointment date and time The status of your appointment Information necessary to identify and manage your booking Naraak does not require users to upload medical reports, laboratory results, X-rays, prescriptions, or other medical documents to book an appointment. We do not collect medical history, symptoms, diagnoses, or treatment information as part of the standard appointment booking process.
+This policy explains what information we collect when you use the Enayetak app, why we collect it, who we share it with, and the choices you have.
 
-How We Use Your Information We use information as necessary to operate and improve Naraak, including to: Create and manage your account Process and manage appointments Display available appointment dates and times Confirm, update, or cancel appointments Communicate with you about your appointments and account Maintain the security and functionality of the application Improve the performance and user experience of our service Comply with applicable legal requirements We do not use information collected through the application to provide medical advice, diagnosis, or treatment.
-Sharing of Information When you book an appointment, Naraak may share the information necessary to process and manage that appointment with the doctor, clinic, medical center, or laboratory selected by you. We may also use trusted service providers that help us operate the application, including providers for hosting, authentication, databases, image storage, notifications, analytics, or other technical infrastructure, where applicable.
-We do not sell your personal information.
+Enayetak connects you with qualified healthcare providers. The app itself does not give medical advice, diagnosis, or treatment, and **it is not an emergency service. In an emergency, call your local emergency number (123 in Egypt) immediately.**
 
-We do not share your information with third parties for their own medical advertising purposes.
+---
 
-We may disclose information when required by applicable law, legal process, or a valid request from a competent authority.
+## 1. Information we collect
 
-Medical Information Naraak is designed to provide appointment booking services. The standard booking process does not require users to provide:
-Medical reports Laboratory results X-rays or medical images Symptoms Medical history Diagnoses Prescriptions Treatment information Naraak does not provide medical diagnosis, treatment recommendations, or medical advice. Any medical consultation, diagnosis, or treatment is provided directly by the healthcare professional or service provider you choose.
+### Information you give us
 
-Camera and Photo Library Naraak may request access to your device camera or photo library when you choose to add or change your profile picture. Camera and photo library access is used solely to allow you to select or take a profile picture for your Naraak account.
-We do not use your camera or photo library to collect medical reports, laboratory results, X-rays, prescriptions, or other medical documents.
+- **Account information:** first and last name, mobile phone number, password, gender, and date of birth. Your phone number is verified by a one-time code (OTP).
+- **Profile picture (optional):** a photo you take or choose from your library.
+- **Patient information:** when you request a service for yourself or for someone else (for example a family member), we collect that person's full name, phone number, age, gender, nationality, national ID number, and their relationship to you. You can save these people to reuse them in later requests.
+- **Health information:** to arrange the right service, a request may include weight, height, blood type, chronic conditions, the reason for the request, and notes for the provider.
+- **Medical files and attachments (optional):** documents, prescriptions, test results, or images you choose to upload to your medical file or attach to a request, and results that providers add to your requests.
+- **Address and location:** the address where the service or delivery should take place (city, area, street, building, floor, apartment, landmark, directions), and the location you pick on the map.
+- **Orders and requests:** the services, tests, supplies, and products you request, quantities, rental periods, preferred dates and times, order status, and your order history.
+- **Ratings and reviews:** ratings and comments you leave about a service. Reviews may be shown to other users with your name.
+- **Messages to us:** your name, email address, and message when you use the Contact Us form.
 
-Access to the camera and photo library is optional. You can manage or disable these permissions at any time through your device settings.
+### Information collected automatically
 
-Photos selected as profile pictures may be uploaded to our servers or to our service providers as necessary to store and display your profile picture within the application.
+- **Device location:** only if you allow it, and only while you are using the app, to help you set your address on the map. You can refuse and enter your address manually.
+- **Push notification token:** to send you updates about your requests and account.
+- **Technical information:** app version and basic device information needed to keep the app working and to tell you when an update is required.
 
-Data Security We take reasonable technical and organizational measures to protect information handled through Naraak against unauthorized access, alteration, disclosure, or destruction. However, no method of electronic transmission or electronic storage is completely secure, and we cannot guarantee absolute security.
+### Payments
 
-Data Retention We retain information only for as long as reasonably necessary to provide our services, manage your account and appointments, maintain security, resolve disputes, comply with legal obligations, and fulfill other legitimate business purposes. When information is no longer necessary and there is no legal requirement to retain it, we will take reasonable steps to delete or anonymize it.
+Online payments are processed by our payment provider **Fawry**. Card details are entered in Fawry's secure payment screen and are handled by Fawry; we do not receive or store your full card number. We keep a record of each payment (amount, method, status, and reference) with your order.
 
-Your Rights Depending on applicable law, you may have rights regarding your personal information, including the right to: Request access to your information Request correction of inaccurate information Request deletion of your information Request information about how your information is used To submit a privacy-related request, please contact us using the information provided below.
+## 2. How we use your information
 
-Children's Privacy Naraak is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe that a child has provided us with personal information, please contact us so that we can take appropriate steps to remove the information.
+- To create, secure, and manage your account and verify your phone number.
+- To process, schedule, deliver, and follow up on your requests and orders.
+- To share the necessary details with the provider who performs your service.
+- To keep your medical file and request history available to you in the app.
+- To process payments and refunds.
+- To send you notifications about your requests, account, and important app updates.
+- To answer your messages and provide support.
+- To keep the app secure, prevent fraud, and comply with the law.
 
-If applicable law requires a different minimum age or parental consent, we will comply with the applicable requirements.
+We do **not** sell your personal information, and we do **not** use your health information for advertising.
 
-Third-Party Services The application may rely on third-party services necessary to provide technical functionality, such as hosting, authentication, databases, image storage, notifications, analytics, or other infrastructure services. These providers may process information on our behalf and are expected to handle such information in accordance with applicable privacy and security requirements.
+## 3. Who we share it with
 
-Links to Other Websites Naraak may contain links to websites or services operated by third parties. We are not responsible for the privacy practices, content, or security of third-party websites or services. We encourage you to review their privacy policies before providing personal information to third parties.
+- **Healthcare and service providers:** the doctor, nurse, laboratory, or supplier who handles your request receives the information needed to perform it, such as the patient's details, the relevant health information and attachments, the address, and the appointment time.
+- **Service providers that run the app on our behalf:** hosting and database providers, Google Firebase (push notifications and app configuration), Google Maps (map display and location), SMS providers (verification codes), and Fawry (payments). They may only use the information to provide their service to us.
+- **Legal reasons:** when required by law, court order, or a valid request from a competent authority, or to protect the rights and safety of our users and others.
 
-Changes to This Privacy Policy We may update this Privacy Policy from time to time. When we make changes, we will update the "Last Updated" date at the top of this Privacy Policy.
+## 4. How we protect your information
 
-We encourage you to review this Privacy Policy periodically to stay informed about how we handle information.
+Information is transmitted over encrypted connections (HTTPS). Your login credentials are stored on your device using the device's secure storage. Access to personal and health information is limited to the people and providers who need it to deliver your service. No method of transmission or storage is completely secure, but we work to protect your information.
 
-Contact Us If you have any questions, concerns, or requests regarding this Privacy Policy or your personal information, please contact us: Email: Support@cyparta.com
+## 5. How long we keep it
+
+We keep your information while your account is active and as long as needed to provide the services, keep records of medical services and payments, resolve disputes, and meet legal obligations. When it is no longer needed, we delete or anonymize it.
+
+## 6. Your choices and rights
+
+- **Access and correction:** you can view and edit your profile, saved people, and saved addresses in the app.
+- **Delete your account:** go to **Profile > Delete Account** in the app. Your account will be deleted together with the personal information associated with it, except for records we are required by law to keep.
+- **Permissions:** you can turn off location, camera, photos, and notifications at any time in your device settings. The app keeps working; some features, such as picking your location on the map, will need you to enter the information manually.
+- **Other requests:** to ask what information we hold about you or to make any other privacy request, contact us at the email below.
+
+## 7. Children
+
+Accounts are for people aged 18 or older. A parent or guardian may request services for a child and provide the child's information through their own account. We do not knowingly allow children to create accounts.
+
+## 8. Changes to this policy
+
+We may update this policy. When we do, we will change the "Last updated" date above, and for significant changes we will notify you in the app.
+
+## 9. Contact us
+
+Email: **support@cyparta.com**
+
+---
+
+# سياسة الخصوصية لتطبيق عنايتك
+
+**آخر تحديث: 29 ديسمبر 2026**
+
+عنايتك تطبيق لخدمات الرعاية الصحية المنزلية تديره شركة Cyparta. من خلال التطبيق يمكنك طلب زيارات الأطباء والتمريض في المنزل، والتحاليل الطبية المنزلية، والمستلزمات والأجهزة الطبية (شراء أو إيجار)، ومنتجات المتجر الطبي، والاحتفاظ بملف طبي لطلباتك ومرفقاتك.
+
+توضح هذه السياسة البيانات التي نجمعها عند استخدامك التطبيق، ولماذا نجمعها، ومع من نشاركها، والخيارات المتاحة لك.
+
+يوصلك عنايتك بمقدمي رعاية صحية مؤهلين، ولا يقدم التطبيق نفسه استشارة أو تشخيصًا أو علاجًا طبيًا، **وهو ليس خدمة طوارئ. في الحالات الطارئة اتصل فورًا برقم الإسعاف 123.**
+
+## 1. البيانات التي نجمعها
+
+**بيانات تقدمها أنت:**
+- **بيانات الحساب:** الاسم الأول والأخير، رقم الموبايل، كلمة المرور، النوع، تاريخ الميلاد. ويتم التحقق من رقم الموبايل برمز يُرسل إليك (OTP).
+- **صورة الملف الشخصي (اختيارية):** صورة تلتقطها بالكاميرا أو تختارها من الصور.
+- **بيانات المريض:** عند طلب خدمة لنفسك أو لشخص آخر (مثل أحد أفراد العائلة) نجمع اسمه بالكامل، ورقم هاتفه، وسنه، ونوعه، وجنسيته، ورقمه القومي، وصلة قرابته بك. ويمكنك حفظ هؤلاء الأشخاص لاستخدامهم في طلبات لاحقة.
+- **البيانات الصحية:** لترتيب الخدمة المناسبة قد يتضمن الطلب الوزن، والطول، وفصيلة الدم، والأمراض المزمنة، وسبب الطلب، وملاحظات لمقدم الخدمة.
+- **الملفات والمرفقات الطبية (اختيارية):** المستندات أو الروشتات أو نتائج التحاليل أو الصور التي تختار رفعها إلى ملفك الطبي أو إرفاقها بطلب، والنتائج التي يضيفها مقدمو الخدمة إلى طلباتك.
+- **العنوان والموقع:** عنوان تقديم الخدمة أو التوصيل (المدينة، المنطقة، الشارع، المبنى، الدور، الشقة، علامة مميزة، إرشادات الوصول)، والموقع الذي تحدده على الخريطة.
+- **الطلبات:** الخدمات والتحاليل والمستلزمات والمنتجات التي تطلبها، والكميات، ومدة الإيجار، والمواعيد المفضلة، وحالة الطلب، وسجل طلباتك.
+- **التقييمات والآراء:** تقييماتك وتعليقاتك على الخدمة، وقد تظهر لمستخدمين آخرين مع اسمك.
+- **رسائلك إلينا:** اسمك وبريدك الإلكتروني ورسالتك عند استخدام نموذج "تواصل معنا".
+
+**بيانات تُجمع تلقائيًا:**
+- **موقع الجهاز:** فقط إذا سمحت بذلك، وأثناء استخدام التطبيق فقط، لمساعدتك في تحديد عنوانك على الخريطة. ويمكنك الرفض وكتابة العنوان يدويًا.
+- **رمز الإشعارات:** لإرسال تحديثات عن طلباتك وحسابك.
+- **بيانات تقنية:** إصدار التطبيق وبيانات أساسية عن الجهاز لازمة لتشغيل التطبيق وإبلاغك عند الحاجة إلى تحديث.
+
+**المدفوعات:** تتم المدفوعات الإلكترونية عن طريق مزود الدفع **فوري (Fawry)**. تُدخل بيانات البطاقة في شاشة الدفع الآمنة الخاصة بفوري، ولا نستلم رقم بطاقتك الكامل ولا نخزنه. ونحتفظ بسجل لكل عملية دفع (المبلغ، الطريقة، الحالة، الرقم المرجعي) مع طلبك.
+
+## 2. كيف نستخدم بياناتك
+- إنشاء حسابك وتأمينه وإدارته والتحقق من رقم موبايلك.
+- تنفيذ طلباتك وجدولتها وتوصيلها ومتابعتها.
+- مشاركة التفاصيل اللازمة مع مقدم الخدمة الذي سينفذ طلبك.
+- إتاحة ملفك الطبي وسجل طلباتك لك داخل التطبيق.
+- تنفيذ المدفوعات والمبالغ المستردة.
+- إرسال إشعارات عن طلباتك وحسابك والتحديثات المهمة للتطبيق.
+- الرد على رسائلك وتقديم الدعم.
+- الحفاظ على أمان التطبيق ومنع الاحتيال والالتزام بالقانون.
+
+نحن **لا** نبيع بياناتك الشخصية، و**لا** نستخدم بياناتك الصحية لأغراض إعلانية.
+
+## 3. مع من نشارك بياناتك
+- **مقدمو الرعاية الصحية والخدمات:** الطبيب أو الممرض أو المعمل أو المورد الذي ينفذ طلبك يستلم البيانات اللازمة لتنفيذه، مثل بيانات المريض والمعلومات الصحية والمرفقات المرتبطة بالطلب والعنوان والموعد.
+- **مزودو خدمات يشغّلون التطبيق نيابة عنا:** خدمات الاستضافة وقواعد البيانات، وGoogle Firebase (الإشعارات وإعدادات التطبيق)، وخرائط Google (عرض الخريطة والموقع)، ومزودو الرسائل النصية (رموز التحقق)، وفوري (المدفوعات). ولا يحق لهم استخدام البيانات إلا لتقديم خدماتهم لنا.
+- **لأسباب قانونية:** عندما يطلب القانون أو أمر قضائي أو جهة مختصة ذلك، أو لحماية حقوق وسلامة مستخدمينا وغيرهم.
+
+## 4. حماية بياناتك
+تُنقل البيانات عبر اتصالات مشفرة (HTTPS)، وتُحفظ بيانات تسجيل الدخول على جهازك في التخزين الآمن للجهاز، ويقتصر الوصول إلى البيانات الشخصية والصحية على الأشخاص ومقدمي الخدمة الذين يحتاجونها لتقديم خدمتك. ولا توجد وسيلة نقل أو تخزين آمنة تمامًا، لكننا نعمل على حماية بياناتك.
+
+## 5. مدة الاحتفاظ بالبيانات
+نحتفظ ببياناتك طوال فترة نشاط حسابك، وطالما كان ذلك لازمًا لتقديم الخدمات، والاحتفاظ بسجلات الخدمات الطبية والمدفوعات، وحل النزاعات، والوفاء بالالتزامات القانونية. وعندما لا تعود هناك حاجة إليها نحذفها أو نجعلها مجهولة الهوية.
+
+## 6. خياراتك وحقوقك
+- **الاطلاع والتعديل:** يمكنك عرض وتعديل ملفك الشخصي والأشخاص والعناوين المحفوظة من داخل التطبيق.
+- **حذف الحساب:** من **الملف الشخصي > حذف الحساب** داخل التطبيق. يُحذف حسابك مع البيانات الشخصية المرتبطة به، باستثناء السجلات التي يلزمنا القانون بالاحتفاظ بها.
+- **الأذونات:** يمكنك إيقاف إذن الموقع أو الكاميرا أو الصور أو الإشعارات في أي وقت من إعدادات جهازك. يظل التطبيق يعمل، لكن بعض الخصائص، مثل تحديد موقعك على الخريطة، ستحتاج منك إدخال البيانات يدويًا.
+- **طلبات أخرى:** لمعرفة البيانات التي نحتفظ بها عنك أو لأي طلب آخر يخص الخصوصية، تواصل معنا على البريد الإلكتروني أدناه.
+
+## 7. الأطفال
+الحسابات مخصصة لمن هم في سن 18 عامًا فأكثر. يمكن لولي الأمر طلب خدمات لطفله وإدخال بياناته من خلال حسابه الخاص، ولا نسمح عن علم للأطفال بإنشاء حسابات.
+
+## 8. التغييرات على هذه السياسة
+قد نحدّث هذه السياسة، وعندها سنغيّر تاريخ "آخر تحديث" أعلاه، وفي حالة التغييرات الجوهرية سنبلغك داخل التطبيق.
+
+## 9. تواصل معنا
+البريد الإلكتروني: **support@cyparta.com**
